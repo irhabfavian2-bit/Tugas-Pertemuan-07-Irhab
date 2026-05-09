@@ -48,7 +48,7 @@ fun ProfilScreen() {
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
-            text = "Teknik Informatika",
+            text = "D3 Sistem Informasi",
             fontSize = 20.sp
         )
     }
