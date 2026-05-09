@@ -48,6 +48,14 @@ fun ProfilScreen() {
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
+            text = "24.31.0006",
+            fontSize = 20.sp,
+            fontWeight = FontWeight.Medium
+        )
+
+        Spacer(modifier = Modifier.height(8.dp))
+
+        Text(
             text = "D3 Sistem Informasi",
             fontSize = 20.sp
         )
